@@ -1,0 +1,21 @@
+# Virtual Environments
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE / Editor Configuration
+.vscode/
+.idea/
+
+
+# Ignore the .env file where your API key is stored.
+.env
+
+
+# Ignore the dummy Python script
+dummy.py
+
+# Ignore all text files in the project
+*.txt
