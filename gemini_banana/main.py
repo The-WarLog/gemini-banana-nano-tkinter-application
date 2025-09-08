@@ -18,12 +18,12 @@ def generated_image():
         return
 
     try:
-        # This function call is from your original code
+       
         generate_gemini_image(prompt)
 
         
-        # For better portability, consider making this a relative path or a configurable variable.
-        image_path = r"C:\Users\divye\OneDrive\Pictures\Saved Pictures\gemini.png"
+     
+        image_path = r"C:\Users\user\OneDrive\Pictures\Saved Pictures\gemini.png"
         
         img = Image.open(image_path)
         img = img.resize((500, 350), Image.Resampling.LANCZOS)
@@ -65,7 +65,7 @@ def start_altering_the_image():
             return
         
         generate_gemini_uploaded_image(prompt,image_to_alter)
-        img2_path=r"C:\Users\divye\OneDrive\Pictures\Saved Pictures\gemini.png"
+        img2_path=r"C:\Users\user\OneDrive\Pictures\Saved Pictures\gemini.png"
         img2=Image.open(img2_path)
         img2=img2.resize((500,350),Image.Resampling.LANCZOS)
         phtot2=ImageTk.PhotoImage(img2)
@@ -78,7 +78,7 @@ def start_altering_the_image():
 #root
 root = tk.Tk()
 root.title("Gemini Image Generator")
-# --- UI IMPROVEMENT: Increased default window size for two panels ---
+
 root.geometry("1100x700")  
 root.configure(bg="#e0e0e0") 
 
@@ -90,11 +90,11 @@ style.theme_use('clam')
 content_frame = ttk.Frame(root, padding="20")
 content_frame.pack(expand=True, fill="both", padx=10, pady=10)
 
-# --- UI IMPROVEMENT: Configure both columns to share space equally ---
+
 content_frame.columnconfigure(0, weight=1) 
 content_frame.columnconfigure(1, weight=1) 
 
-# --- UI IMPROVEMENT: Configure the image row once with weight for vertical expansion ---
+
 content_frame.rowconfigure(0, minsize=400, weight=1)
 
 # Left image panel
@@ -107,7 +107,7 @@ image_label = ttk.Label(
     anchor="center",
     font=("Helvetica", 12)
 )
-# --- UI IMPROVEMENT: Added padx for spacing between panels ---
+
 image_label.grid(row=0, column=0, sticky="nsew", pady=(0, 20), padx=(0, 10))
 
 
@@ -121,7 +121,7 @@ image_label_result = ttk.Label(
     anchor="center",
     font=("Helvetica", 12)
 )
-# --- UI IMPROVEMENT: Added padx for spacing between panels ---
+# Added padx for spacing between panels 
 image_label_result.grid(row=0, column=1, sticky="nsew", pady=(0, 20), padx=(10, 0))
 
 
@@ -137,7 +137,7 @@ textbox = tk.Text(
 )
 textbox.pack(expand=True, fill="both")
 
-# --- UI IMPROVEMENT: Grouped all buttons into a dedicated frame for a clean layout ---
+#  Grouped all buttons into a dedicated frame for a clean layout 
 button_frame = ttk.Frame(content_frame)
 button_frame.grid(row=2, column=0, columnspan=2, sticky="ew")
 button_frame.columnconfigure(0, weight=1)
