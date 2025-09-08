@@ -11,7 +11,7 @@ if not api_key:
     raise ValueError("API key not found. Please set the GENAI_API_KEY environment variable.")
 client = genai.Client(api_key=api_key)
 
-save_path = r"C:\Users\divye\OneDrive\Pictures\Saved Pictures\gemini.png"
+save_path = r"C:\Users\user\OneDrive\Pictures\Saved Pictures\gemini.png"
 def generate_gemini_image(prompt):
     # Ensure the API key is loaded
     
